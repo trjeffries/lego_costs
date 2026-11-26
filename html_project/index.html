@@ -631,11 +631,34 @@
       </section>
     </main>
     <footer class="site-footer">
-      <div class="page-width">
-        A closer look at what LEGO sets cost, one brick at a time.
+      <div class="page-width site-footer-content">
+        <span>A closer look at what LEGO sets cost, one brick at a time.</span>
+        <a href="#privacy-notice" id="privacy-link" aria-haspopup="dialog">Privacy</a>
       </div>
     </footer>
+    <dialog id="privacy-notice" class="privacy-dialog" aria-labelledby="privacy-title">
+      <div class="privacy-dialog-heading">
+        <h2 id="privacy-title">Privacy notice</h2>
+        <form method="dialog"><button type="submit" aria-label="Close privacy notice">&times;</button></form>
+      </div>
+      <p>This website is operated by Tim Jeffries. For privacy enquiries, email <a href="mailto:tim@databytim.uk">tim@databytim.uk</a>.</p>
+      <h3>Hosting and DNS</h3>
+      <p>This site is hosted on GitHub Pages. GitHub logs and stores visitors' IP addresses for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+      <p>Authoritative DNS for this domain is provided by Cloudflare, Inc. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
+      <h3>External resources</h3>
+      <p>The site loads Bootstrap from StackPath and D3 from jsDelivr. When your browser requests these files, the providers may receive technical information such as your IP address.</p>
+      <h3>Using the dashboard</h3>
+      <p>The dashboard loads LEGO data into your browser, where its charts and filters operate. This site has no contact form or its own analytics. No cookies are used.</p>
+      <h3>Your rights</h3>
+      <p>You can contact Tim about your personal information and your data protection rights. You can also complain to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
+    </dialog>
     <div id="chart-tooltip" class="d3-tooltip" role="status" hidden></div>
+    <script>
+      document.getElementById("privacy-link").addEventListener("click", function (event) {
+        event.preventDefault();
+        document.getElementById("privacy-notice").showModal();
+      });
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
     <script src="script.js?v=20261029g"></script>
   </body>

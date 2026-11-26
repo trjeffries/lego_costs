@@ -262,6 +262,15 @@ a:hover { color: var(--coral-dark); text-decoration: none; }
 .annual-top-five-tooltip-list li + li { margin-top: .25rem; }
 .annual-top-five-tooltip-list .star-wars-set-name { color: #ff9b89; }
 .site-footer { padding: 28px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+.site-footer-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+.site-footer-content a, .privacy-dialog a { color: var(--teal); text-decoration: underline; }
+.privacy-dialog { width: min(640px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 28px; border: 1px solid var(--line); border-radius: 16px; color: var(--ink); box-shadow: 0 20px 70px rgba(0, 0, 0, .2); }
+.privacy-dialog::backdrop { background: rgba(18, 39, 42, .6); }
+.privacy-dialog-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.privacy-dialog-heading h2 { margin: 0 0 20px; }
+.privacy-dialog-heading button { border: 0; background: transparent; color: inherit; font-size: 2rem; line-height: 1; cursor: pointer; }
+.privacy-dialog h3 { margin: 20px 0 8px; font-size: 1.05rem; }
+.privacy-dialog p { margin: 0 0 12px; }
 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr 320px; }

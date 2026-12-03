@@ -243,7 +243,9 @@
               </svg>
             </span>
             <span class="question-kicker">AT THE TOP END</span>
-            <span class="question-title">What do the priciest sets cost?</span>
+            <span class="question-title"
+              >What do the most expensive sets cost?</span
+            >
           </button>
           <button
             id="high-cost-tab"
@@ -338,7 +340,8 @@
             </div>
             <div class="star-wars-legend" aria-hidden="true">
               <span
-                ><i class="legend-star-wars-range"></i> Middle 50% of sets</span
+                ><i class="legend-star-wars-range"></i> Middle 50% of Star Wars
+                sets</span
               >
               <span><i class="legend-star-wars-median"></i> Annual median</span>
             </div>
@@ -435,7 +438,7 @@
               <div>
                 <p class="question-kicker">AT THE TOP END</p>
                 <h3 id="top-five-price-heading">
-                  What do the priciest sets cost?
+                  What do the most expensive sets cost?
                 </h3>
                 <p>
                   Here's an obvious one to look at, so let's take the average
@@ -474,8 +477,16 @@
                 <p class="question-kicker">ABOVE £100</p>
                 <h3>How common are pricier sets?</h3>
                 <p>
-                  Each year, how many sets have a UK list price over £100, and
-                  what share of sets with a listed UK price do they make up?
+                  After all, it's the priciest sets that get the most attention,
+                  so with more of those getting released every year, and taking
+                  up a higher and higher proportion, it doesn't really matter if
+                  sometimes they have a great price to part ratio (here's
+                  looking at you,
+                  <a
+                    class="godzilla-link"
+                    href="https://www.lego.com/en-gb/product/godzilla-21375"
+                    >Godzilla</a
+                  >!)
                 </p>
               </div>
             </div>
@@ -632,32 +643,72 @@
     </main>
     <footer class="site-footer">
       <div class="page-width site-footer-content">
-        <span>A closer look at what LEGO sets cost, one brick at a time.</span>
-        <a href="#privacy-notice" id="privacy-link" aria-haspopup="dialog">Privacy</a>
+        <a href="#privacy-notice" id="privacy-link" aria-haspopup="dialog"
+          >Privacy</a
+        >
       </div>
     </footer>
-    <dialog id="privacy-notice" class="privacy-dialog" aria-labelledby="privacy-title">
+    <dialog
+      id="privacy-notice"
+      class="privacy-dialog"
+      aria-labelledby="privacy-title"
+    >
       <div class="privacy-dialog-heading">
         <h2 id="privacy-title">Privacy notice</h2>
-        <form method="dialog"><button type="submit" aria-label="Close privacy notice">&times;</button></form>
+        <form method="dialog">
+          <button type="submit" aria-label="Close privacy notice">
+            &times;
+          </button>
+        </form>
       </div>
-      <p>This website is operated by Tim Jeffries. For privacy enquiries, email <a href="mailto:tim@databytim.uk">tim@databytim.uk</a>.</p>
+      <p>
+        This website is operated by Tim Jeffries. For privacy enquiries, email
+        <a href="mailto:tim@databytim.uk">tim@databytim.uk</a>.
+      </p>
       <h3>Hosting and DNS</h3>
-      <p>This site is hosted on GitHub Pages. GitHub logs and stores visitors' IP addresses for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
-      <p>Authoritative DNS for this domain is provided by Cloudflare, Inc. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
+      <p>
+        This site is hosted on GitHub Pages. GitHub logs and stores visitors' IP
+        addresses for security purposes. See the
+        <a
+          href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          >GitHub privacy statement</a
+        >.
+      </p>
+      <p>
+        Authoritative DNS for this domain is provided by Cloudflare, Inc. See
+        <a href="https://www.cloudflare.com/privacypolicy/"
+          >Cloudflare's privacy policy</a
+        >.
+      </p>
       <h3>External resources</h3>
-      <p>The site loads Bootstrap from StackPath and D3 from jsDelivr. When your browser requests these files, the providers may receive technical information such as your IP address.</p>
+      <p>
+        The site loads Bootstrap from StackPath and D3 from jsDelivr. When your
+        browser requests these files, the providers may receive technical
+        information such as your IP address.
+      </p>
       <h3>Using the dashboard</h3>
-      <p>The dashboard loads LEGO data into your browser, where its charts and filters operate. This site has no contact form or its own analytics. No cookies are used.</p>
+      <p>
+        The dashboard loads LEGO data into your browser, where its charts and
+        filters operate. This site has no contact form or its own analytics. No
+        cookies are used.
+      </p>
       <h3>Your rights</h3>
-      <p>You can contact Tim about your personal information and your data protection rights. You can also complain to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</p>
+      <p>
+        You can contact Tim about your personal information and your data
+        protection rights. You can also complain to the
+        <a href="https://ico.org.uk/make-a-complaint/"
+          >Information Commissioner's Office</a
+        >.
+      </p>
     </dialog>
     <div id="chart-tooltip" class="d3-tooltip" role="status" hidden></div>
     <script>
-      document.getElementById("privacy-link").addEventListener("click", function (event) {
-        event.preventDefault();
-        document.getElementById("privacy-notice").showModal();
-      });
+      document
+        .getElementById("privacy-link")
+        .addEventListener("click", function (event) {
+          event.preventDefault();
+          document.getElementById("privacy-notice").showModal();
+        });
     </script>
     <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
     <script src="script.js?v=20261029g"></script>
